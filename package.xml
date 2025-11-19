@@ -2,6 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>grasp_interfaces_hka</name>
+
   <version>0.1.0</version>
   <description>Custom ROS2 interfaces for grasp generation with RGB-D input using armar bridge</description>
   <maintainer email="yucheng.tang@h-ka.de">Your Name</maintainer>

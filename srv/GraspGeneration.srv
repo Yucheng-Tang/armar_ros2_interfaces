@@ -1,0 +1,13 @@
+# GraspGeneration Service
+# This service generates grasps from RGB-D input
+
+# Request
+sensor_msgs/Image rgb_image
+sensor_msgs/Image depth_image
+sensor_msgs/CameraInfo depth_intrinsic
+
+---
+
+# Response
+string robot_id
+grasp_interfaces_hka/Action[] actions
